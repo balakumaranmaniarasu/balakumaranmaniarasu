@@ -12,6 +12,11 @@ Senior Data Architect with 13+ years designing enterprise-grade data platforms a
 
 A retrieval-augmented generation (RAG) pipeline over 80 synthetic clinical notes and FHIR-style records. Patient identifiers are masked and dates are shifted per patient before chunking, embedding, and indexing, and quality gates stop the pipeline if PHI is left over. Includes local vector search in Chroma, optional cited answers from a local LLM, and retrieval evaluation on 15 test questions: hit rate@1 0.60, hit rate@3 1.00, hit rate@5 1.00.
 
+### [Healthcare Claims Data Warehouse](https://github.com/balakumaranmaniarasu/healthcare-claims-warehouse)
+`dbt` `DuckDB` `Dimensional Modeling` `Star Schema` `SCD Type 2` `Healthcare`
+
+A healthcare claims data warehouse with a star schema, conformed dimensions and SCD Type 2 member history, built with dbt and DuckDB. Claims join to the member version that was true on the service date, including a late-arriving member change. Tests check grain, referential integrity and non-overlapping history. All data is synthetic.
+
 ## Experience Highlights
 
 **LLM-Powered SQL Assistant & Data Documentation Engine**
